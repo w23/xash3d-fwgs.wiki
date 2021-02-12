@@ -39,4 +39,4 @@ sudo ninja -C build install
 ## Build Xash3D
 1. Build it as usual, with hlsdk-xash3d and copying hl/client_armv6hf.so so from dll and cl_dlls into corresponding dirs under valve/, getting official valve HL1 data, etc etc
 2. Copy build spv shaders from your desktop to valve/
-3. Enjoy low fps and no models `LD_LIBRARY_PATH=. ./xash3d -log -dev 2 -ref v`
+3. Enjoy low fps and no models `LD_LIBRARY_PATH=. ./xash3d -log -dev 2 -ref vk`
