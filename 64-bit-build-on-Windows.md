@@ -67,4 +67,5 @@ Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-dev 2` enables verbose logging and console access
 - `-log` makes all console log messages written into `engine.log` file, useful for debugging too
 - `+map c1a0d` makes you load a semi-useful map immediately, spares you from navigating menus, etc.
+
 You can also pass `-rtx` argument which will try to force-enable RTX extensions. As of 2021-02-22 it doesn't do anything else yet.
