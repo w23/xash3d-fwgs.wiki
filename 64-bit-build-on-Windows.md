@@ -59,7 +59,8 @@ Manually copy resulting
 - `hlsdk-xash3d/build/amd64-release/cl_dll/client_amd64.dll` to `xash3d-fwgs/build/amd64-debug-prefix/valve/cl_dlls/client_amd64.dll`
 - `hlsdk-xash3d/build/amd64-release/dlls/hl_amd64.dll` to `xash3d-fwgs/build/amd64-debug-prefix/valve/dlls/hl_amd64.dll`
 
-## Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
+## Run
+Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
 - `-vkdebug` ensures that additional debug checks/labels are present (useful for renderdoc-debugging) and that validation layers are engaged (useful to lower probability of corrupting gpu state)
