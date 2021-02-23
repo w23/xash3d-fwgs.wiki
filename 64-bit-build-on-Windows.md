@@ -55,12 +55,14 @@ cd hlsdk-xash3d
 cd ..
 ```
 Note that there's no `./waf install`. It's broken.
+
 Manually copy resulting files from `hlsdk-xash3d/build/amd64-release/` to `xash3d-fwgs/build/amd64-debug-prefix/valve/`:
 - `cl_dll/client_amd64.dll` to `cl_dlls/client_amd64.dll`
 - `dlls/hl_amd64.dll` to `dlls/hl_amd64.dll`
 
 ## Run
 Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
+
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
 - `-vkdebug` ensures that additional debug checks/labels are present (useful for renderdoc-debugging) and that validation layers are engaged (useful to lower probability of corrupting gpu state)
