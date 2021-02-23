@@ -55,9 +55,9 @@ cd hlsdk-xash3d
 cd ..
 ```
 Note that there's no `./waf install`. It's broken.
-Manually copy resulting
-- `hlsdk-xash3d/build/amd64-release/cl_dll/client_amd64.dll` to `xash3d-fwgs/build/amd64-debug-prefix/valve/cl_dlls/client_amd64.dll`
-- `hlsdk-xash3d/build/amd64-release/dlls/hl_amd64.dll` to `xash3d-fwgs/build/amd64-debug-prefix/valve/dlls/hl_amd64.dll`
+Manually copy resulting files from `hlsdk-xash3d/build/amd64-release/` to `xash3d-fwgs/build/amd64-debug-prefix/valve/`:
+- `cl_dll/client_amd64.dll` to `cl_dlls/client_amd64.dll`
+- `dlls/hl_amd64.dll` to `dlls/hl_amd64.dll`
 
 ## Run
 Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
