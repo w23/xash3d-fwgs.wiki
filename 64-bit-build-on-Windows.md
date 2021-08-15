@@ -1,5 +1,9 @@
 # Oh boy
 
+## Why do you even need 64bit build?
+Ray tracing extensions are only supported for 64bit processes (at least on Nvidia). 32bit process just won't see any ray tracing available even when using the latest drivers and a capable GPU.
+Therefore, for RTX we need to build 64bit binaries.
+
 ## Get stuff
 ### Half-Life game data
 You need to e.g. install Steam WON version or something. Older/original GoldSrc one, not newer Source one.
@@ -59,6 +63,9 @@ Note that there's no `./waf install`. It's broken.
 Manually copy resulting files from `hlsdk-xash3d/build/amd64-release/` to `xash3d-fwgs/build/amd64-debug-prefix/valve/`:
 - `cl_dll/client_amd64.dll` to `cl_dlls/client_amd64.dll`
 - `dlls/hl_amd64.dll` to `dlls/hl_amd64.dll`
+
+### (RTX) Copy temporary rad files to get lights
+- copy `ref_vk/rad` directory to `valve` directory. E.g. you should have `build/amd64-release-prefix/valve/rad` dir full of rad files. Note that these are copied from another project and are at a very early stage. Lighting they provide is not very high quality for the RTX renderer (which is not high quality itself at this point kekw).
 
 ## Run
 Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
