@@ -1,12 +1,24 @@
 # Oh boy
 
+### So you want to try this, huh?
+Note that it is a work in progress. It will most certainly look weird, have glitches, not work as expected, or completely refuse to work.
+
 ## Why do you even need 64bit build?
 Ray tracing extensions are only supported for 64bit processes (at least on Nvidia). 32bit process just won't see any ray tracing available even when using the latest drivers and a capable GPU.
 Therefore, for RTX we need to build 64bit binaries.
 
+## What if I'm running Linux?
+It works on Linux too, and in fact it is mostly developed on Linux.
+Instructions are essentially the same, just `s/dll/so/g` and you should be good to go.
+Note that as of writing (Sep 2021) you need amdgpu-pro drivers to get ray tracing extensions on AMD GPUs. Installing just `amdvlk64.so.1.0` with its icd json file should be enough.
+
 ## Get stuff
 ### Half-Life game data
 You need to e.g. install Steam WON version or something. Older/original GoldSrc one, not newer Source one.
+
+### Vulkan SDK
+Download one from https://vulkan.lunarg.com/ and install it.
+If you're on Linux there's a high chance that you can just use your package manager to install it.
 
 ### SDL2
 1. Get `(Visual C++ 32/64-bit)` SDL2 from https://www.libsdl.org/download-2.0.php. Example: `SDL2-devel-2.0.14-VC.zip`
