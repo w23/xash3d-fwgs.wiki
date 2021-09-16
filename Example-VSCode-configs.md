@@ -1,4 +1,5 @@
-```launch.json
+launch.json
+```javascript
 {
     // Use IntelliSense to learn about possible attributes.
     // Hover to view descriptions of existing attributes.
@@ -39,7 +40,8 @@
 }
 ```
 
-```tasks.json
+tasks.json
+```javascript
 {
     // See https://go.microsoft.com/fwlink/?LinkId=733558
     // for the documentation about the tasks.json format
