@@ -76,9 +76,6 @@ Manually copy resulting files from `hlsdk-xash3d/build/amd64-release/` to `xash3
 - `cl_dll/client_amd64.dll` to `cl_dlls/client_amd64.dll`
 - `dlls/hl_amd64.dll` to `dlls/hl_amd64.dll`
 
-### (RTX) Copy temporary rad files to get lights
-- copy `ref_vk/rad` directory to `valve` directory. E.g. you should have `build/amd64-release-prefix/valve/rad` dir full of rad files. Note that these are copied from another project and are at a very early stage. Lighting they provide is not very high quality for the RTX renderer (which is not high quality itself at this point kekw).
-
 ## Run
 Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
 
