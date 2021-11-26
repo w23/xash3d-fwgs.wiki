@@ -14,7 +14,7 @@
 "for" "c2a3_gar3"
 "basecolor_map" "c2a3_gar3.png"
 "normal_map" "c2a3_gar3_normal.png"
-"metal_map" "colors/black.png"
+"metal_map" "/colors/black.png"
 "roughness_map" "c2a3_gar3_roughness.png"
 }
 ```
