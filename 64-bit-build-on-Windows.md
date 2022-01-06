@@ -50,7 +50,7 @@ git clone https://github.com/FWGS/xash-extras
 export PYTHONIOENCODING=utf-8
 
 cd xash3d-fwgs
-./waf configure -8 -T debug -o build/amd64-debug --prefix=build/amd64-debug-prefix --sdl2=C:\\SDK\\SDL2-2.0.14
+./waf configure -8 -T debug -o build/amd64-debug --prefix=build/amd64-debug-prefix --sdl2=C:\\SDK\\SDL2-2.0.14 -P
 ./waf build && ./waf install
 cd ..
 ```
