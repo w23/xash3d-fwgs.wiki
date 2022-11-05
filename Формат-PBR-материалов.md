@@ -6,7 +6,7 @@
   * `/wadname.wad/wadname.mat` — материалы для замены текстур конкретного вад файла (если он задан в карте).
   * `/maps/mapname.bsp/mapname.bsp.mat` — материалы применяемые только на конкретной карте.
   * `/models/materials.mat` — общий файл материалов для всех моделей (содержит инклуды).
-  * `/models/models/modelname/modelname.mdl.mat` — файл для конкретной модели (инклудится через `/models/materials.mat`).
+  * `/models/modelname/modelname.mdl.mat` — файл для конкретной модели (инклудится через `/models/materials.mat`).
   * `/sprites/sprites.mat` — общий файл материалов для всех спрайтов (содержит инклуды).
   * `/sprites/spritename.spr/spritename.spr.mat` — файл для конкретного спрайта (инклудится через `/sprites/sprites.mat`).
 
