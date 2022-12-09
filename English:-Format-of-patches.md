@@ -20,7 +20,7 @@ The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwg
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
 }
-// как альтернатива можно указать пустую текстуру через "_xvk_texture" ""
+// Alternatively, you can specify an empty texture via "_xvk_texture" ""
 ```
 
 #### Add or change the emissive of texture
