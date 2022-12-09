@@ -5,7 +5,7 @@
 Patches are located in `modname/luchiki/maps/mapname.bsp.patch` where modname is the name of the mod (valve for hl), mapname is the name of the target map.
 
 
-The format is similar to [English:-PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
+The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
 
 #### Change texture on the edge
 ```
