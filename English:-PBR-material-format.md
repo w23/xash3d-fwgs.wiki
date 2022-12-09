@@ -39,9 +39,9 @@ Then you can specify the textures manually by analogy. The names of the textures
 
 Next come the maps (textures) themselves to replace the original texture. The texture size step is 16 pixels. All textures at this point must be 8bit RGB(A) PNG. 16bits/sample are not suitable yet, nor is grayscale likely. That is, export textures from (for example) Substance B2M will need to be squeezed to 8 bits per channel.
 
-`"basecolor_map"` base color, color map, similar to a normal texture only without extra highlights and shadows (they are done through the normal map), that is, it is devoid of visual volume, as if we have a completely flat surface in front of us.
+`"basecolor_map"` base color, color map, similar to a diffuse texture only without extra highlights and shadows (they are done through the normal map), that is, it is devoid of visual volume, as if we have a completely flat surface in front of us.
 
-The "normal_map" normal map, which is just describing the light shape of the object, the normal has an opengl format, that is, the light areas on top.
+`"normal_map"` a normal map, which is just describing the light shape of the object, the normal has an opengl format, that is, the light areas on top.
 
 `"metal_map"` a metallic map, black (it's monochrome), describes where the metal (white) or dielectric (black) should be contained.
 
