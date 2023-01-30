@@ -11,7 +11,8 @@ Therefore, for RTX we need to build 64bit binaries.
 It works on Linux too, and in fact it is mostly developed on Linux.
 Instructions are essentially the same, just `s/dll/so/g` and you should be good to go.
 Note that as of writing (Sep 2021) you need amdgpu-pro drivers to get ray tracing extensions on AMD GPUs. Installing just `amdvlk64.so.1.0` with its icd json file should be enough.
-Upd: as of early 2023 it is possible to use open source mesa amdgpu drivers. Just set `RADV_PERFTEST=rt` environment variable prior to running it. It is at lest ~30% slower than proprietary amdgpu-pro drivers, but it works, and even runs on Steam Deck!
+
+UPD: as of early 2023 it is possible to use open source mesa amdgpu drivers. Just set `RADV_PERFTEST=rt` environment variable prior to running it. It is at lest ~30% slower than proprietary amdgpu-pro drivers, but it works, and even runs on Steam Deck!
 
 ## Get stuff
 ### Half-Life game data
