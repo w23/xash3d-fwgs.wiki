@@ -1,4 +1,4 @@
-## Pages in English
+## English
 * [[64 bit build on Windows|English: 64 bit build on Windows]]
 * [[How to add support for mod in ray tracing|English: How to add support for mod in ray tracing]]
 * [[Format of patches|English: Format of patches]]
@@ -7,7 +7,7 @@
 * Misc
   * [[VK on RPi4|English: VK on RPi4]]
 
-## Pages in Russian
+## Russian
 * [[Как добавить поддержку мода в трассировке лучей|Русский: Как добавить поддержку мода в трассировке лучей]]
 * [[Формат патчей|Русский: Формат патчей]]
 * [[Формат PBR материалов|Русский: Формат PBR материалов]]
