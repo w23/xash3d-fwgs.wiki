@@ -1,7 +1,7 @@
 ## English
 * [[64 bit build on Windows]]
 * [[List of console commands]]
-* [[How to add support for mod in ray tracing]]
+* [[How to add ray tracing support to mod]]
 * [[Format of patches]]
 * [[PBR material format]]
 * Misc
@@ -9,7 +9,7 @@
 
 ## Русский
 * [[Список консольных команд]]
-* [[Как добавить поддержку мода в трассировке лучей]]
+* [[Как добавить поддержку трассировку лучей в мод]]
 * [[Формат патчей]]
 * [[Формат PBR материалов]]
 
