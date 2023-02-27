@@ -4,7 +4,6 @@
 * [[Format of patches|English: Format of patches]]
 * [[PBR material format|English: PBR material format]]
 * Misc
-  * [[Example VSCode configs|English: Example VSCode configs]]
   * [[VK on RPi4|English: VK on RPi4]]
 
 ## Pages in Russian
@@ -15,6 +14,7 @@
   * [[Список консольных команд|Русский: Список консольных команд]]
 
 ## Documentation useful for rendering development
+* [[Example VSCode configs|Info: Example VSCode configs]]
 * [[Lighting|Info: Lighting]]
 * [[Textures|Info: Textures]]
 * [[Sprite transparency mode|Info: Sprite transparency mode]]
