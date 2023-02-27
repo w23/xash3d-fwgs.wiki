@@ -1,11 +1,11 @@
 ## English
-* [[64 bit build on Windows|English: 64 bit build on Windows]]
-* [[List of console commands|English: List of console commands]]
-* [[How to add support for mod in ray tracing|English: How to add support for mod in ray tracing]]
-* [[Format of patches|English: Format of patches]]
-* [[PBR material format|English: PBR material format]]
+* [[64 bit build on Windows]]
+* [[List of console commands]]
+* [[How to add support for mod in ray tracing]]
+* [[Format of patches]]
+* [[PBR material format]]
 * Misc
-  * [[VK on RPi4|English: VK on RPi4]]
+  * [[VK on RPi4]]
 
 ## Russian
 * [[Список консольных команд|Русский: Список консольных команд]]
