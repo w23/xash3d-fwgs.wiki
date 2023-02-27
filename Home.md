@@ -8,15 +8,15 @@
   * [[VK on RPi4]]
 
 ## Russian
-* [[Список консольных команд|Русский: Список консольных команд]]
-* [[Как добавить поддержку мода в трассировке лучей|Русский: Как добавить поддержку мода в трассировке лучей]]
-* [[Формат патчей|Русский: Формат патчей]]
-* [[Формат PBR материалов|Русский: Формат PBR материалов]]
+* [[Список консольных команд]]
+* [[Как добавить поддержку мода в трассировке лучей]]
+* [[Формат патчей]]
+* [[Формат PBR материалов]]
 
 ## Documentation useful for rendering development
-* [[Example VSCode configs|Info: Example VSCode configs]]
+* [[Example VSCode configs]]
 * [Render debug maps](https://github.com/w23/xash3d-fwgs/issues/33)
-* [[Lighting|Info: Lighting]]
-* [[Textures|Info: Textures]]
-* [[Sprite transparency mode|Info: Sprite transparency mode]]
-* [[Triangle API|Info: Triangle API]]
+* [[Lighting]]
+* [[Textures]]
+* [[Sprite transparency mode]]
+* [[Triangle API]]
