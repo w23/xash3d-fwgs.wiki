@@ -1,8 +1,9 @@
 Each sprite has its transparency mode set.
-Additive - 256 colors with additive transparency.
-Alphatest - 255 colors; last color is transparency.
-Indexalpha - Grayscale; last color is the sprite color.
-Normal - 256 colors; no blending or trasparency.
+
+* Additive - 256 colors with additive transparency.
+* Alphatest - 255 colors; last color is transparency.
+* Indexalpha - Grayscale; last color is the sprite color.
+* Normal - 256 colors; no blending or trasparency.
 
 > Additive: looks best for explosions, steam, lasers, or other gaseous or light effect. It acts as a brightness map in the scene, brightening whatever appears behind it. What this amounts to is a white pixel in your sprite is essentially totally opaque and white, and black pixel becomes transparent, and every value in between is appropriately translucent, modulo the background behind the sprite. The lighting of the surrounding area will not directly affect the lighting of this sprite, so in extremely dark areas the sprite may appear to be self-illuminating (which is often desirable, especially for explosions and lens flares). The brighter the background behind the sprite, the brighter the sprite will be.
 
