@@ -1,7 +1,7 @@
 ## English
 * [[64 bit build on Windows]]
 * [[List of console commands]]
-* [[How to add support for mod in ray tracing]]
+* [[How to add ray tracing support to mod]]
 * [[Format of patches]]
 * [[PBR material format]]
 * Misc
