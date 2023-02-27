@@ -2,7 +2,7 @@
 * Get surface id via `ui_infotool 1`, or via [bspguy](https://github.com/wootguy/bspguy) (debug info panel face id item).
 * You can get entity id through ~~`ui_infotool 1`~~ `engine.log` (`-dev 2 -log`), or through [bspguy](https://github.com/wootguy/bspguy) (debug info panel entity id item).
 
-Patches are located in `modname/luchiki/maps/mapname.bsp.patch` where modname is the name of the mod (valve for hl), mapname is the name of the target map.
+Patches are located in `modname/luchiki/maps/mapname.bsp.patch` where modname is the name of the mod (valve for hl), mapname is the name of the target map. Examples are in ref/vk/data/valve/luchiki.
 
 
 The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
