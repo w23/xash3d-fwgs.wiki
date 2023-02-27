@@ -4,10 +4,13 @@
 
 Patches are located in `modname/luchiki/maps/mapname.bsp.patch` where modname is the name of the mod (valve for hl), mapname is the name of the target map. Examples are in `ref/vk/data/valve/luchiki`.
 
-
 The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
 
-#### Change texture on the edge
+You can reload on-the-fly patches via the `vk_rtx_reload_patches` command (will not update removable surfaces at this time).
+
+#### Features list
+
+##### Change texture on the edge
 ```
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
@@ -15,7 +18,7 @@ The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwg
 }
 ```
 
-#### Remove edge 
+##### Remove edge 
 ```
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
@@ -23,7 +26,7 @@ The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwg
 // Alternatively, you can specify an empty texture via "_xvk_texture" ""
 ```
 
-#### Add or change the emissive of texture
+##### Add or change the emissive of texture
 ```
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
@@ -32,7 +35,7 @@ The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwg
 ```
 
 
-#### Add entity
+##### Add entity
 ```
 {
 "classname" "light" // instead of light it can be any of halflife.fgd, but right now only light sources are supported
@@ -40,7 +43,7 @@ The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwg
 }
 ```
 
-#### Change entity
+##### Change entity
 ```
 {
 "_xvk_ent_id" "id" // target entity, some light source, could be multiple ids with a space
@@ -49,14 +52,14 @@ The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwg
 }
 ```
 
-#### Remove entity
+##### Remove entity
 ```
 {
 "_xvk_ent_id" "id" // target entity, there can be multiple id's with a space
 }
 ```
 
-#### Change the radius of the light source to pass through the interfering edges
+##### Change the radius of the light source to pass through the interfering edges
 ```
 {
 "_xvk_ent_id" "id" // the target entity of the light, there can be multiple id's with a space
