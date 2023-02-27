@@ -13,7 +13,7 @@
 * [[Формат патчей|Русский: Формат патчей]]
 * [[Формат PBR материалов|Русский: Формат PBR материалов]]
 
-## Documentation
+## Other documentation
 * [[Example VSCode configs|Info: Example VSCode configs]]
 * [Render debug maps](https://github.com/w23/xash3d-fwgs/issues/33)
 * [[Lighting|Info: Lighting]]
