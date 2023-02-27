@@ -9,6 +9,6 @@ copy /Y .\build\cl_dll\client_amd64.pdb %DEST%\cl_dlls\
 copy /Y .\build\dlls\hl_amd64.dll %DEST%\dlls\
 copy /Y .\build\dlls\hl_amd64.pdb %DEST%\dlls\
 ```
-2. Add rad files to your maps, for this you should put them in `\modname\maps\`, the global rad file should be called `light.rad`, it is loaded by default for all maps, then `mapname.rad` overwrites values from it. If rad files are lost, you can take the base light.rad from `ref_vk/data/valve/maps` as a basis.
-3. If necessary [use the map patches](https://github.com/w23/xash3d-fwgs/wiki/English:-Format-of-patches). For example you can redefine light for specific surfaces, remove light sources used to bypass qrad/hlrad limitations. All this without recompiling the main maps! Examples are in `ref_vk/data/valve/luchiki`.
+2. Add rad files to your maps, for this you should put them in `\modname\maps\`, the global rad file should be called `light.rad`, it is loaded by default for all maps, then `mapname.rad` overwrites values from it. If rad files are lost, you can take the base light.rad from `ref/vk/data/valve/maps` as a basis.
+3. If necessary [use the map patches](https://github.com/w23/xash3d-fwgs/wiki/English:-Format-of-patches). For example you can redefine light for specific surfaces, remove light sources used to bypass qrad/hlrad limitations. All this without recompiling the main maps! Examples are in `ref/vk/data/valve/luchiki`.
 4. [Add materials](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format). You can look at the basic materials in `valve\pbr` ([download](https://rtxash.omgwtf.ru/Half-Life-RTX/Half-Life-PBR/src/branch/master)).
