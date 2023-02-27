@@ -6,7 +6,7 @@ Patches are located in `modname/luchiki/maps/mapname.bsp.patch` where modname is
 
 The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
 
-You can reload on-the-fly patches via the `vk_rtx_reload_patches` command (will not update removable surfaces at this time). You can key in, for example `bind m vk_rtx_reload_materials`.
+You can reload on-the-fly patches via the `vk_rtx_reload_patches` command (will not update removable surfaces at this time). You can key in, for example `bind g vk_rtx_reload_patches`.
 
 #### Features list
 
