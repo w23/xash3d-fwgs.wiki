@@ -1,4 +1,4 @@
-To make a raytraced renderer work in your mod you will need:
+To make a raytraced renderer work in mod you will need:
 1. Build your mod's dll in 64bit. For example [hlsdk-xash3d](https://github.com/FWGS/hlsdk-xash3d) is now easily configured in 64bit with a `-8` command, like:
 ```
 set DEST=D:\games\xash3d-fwgs\valve\
