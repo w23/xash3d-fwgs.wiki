@@ -11,7 +11,7 @@
   * `vk_rtx_reload_rad` - Reload rad files.
   * `vk_rtx_reload_patches` - Reload patch files (does not update surface deletion).
   * `vk_lights_dump` - Output the list of light sources to the console/log (`-dev 3` ?).
-  * `vk_rtx_freeze` - Freeze the renderer, while you can move around the map. Obsolete, better to use `playersonly`.
   * `vk_rtx_light_begin` - The sequence number from which to start bouncing light sources.
   * `vk_rtx_light_end` - Order number from which to end light source cutoff.
+  * `vk_rtx_freeze` - Freeze the renderer, while you can move around the map. Obsolete, better to use `playersonly`.
   * `r_lightmap` - Enable lighting only mode, almost like in gl, but showing normals and reflections.
