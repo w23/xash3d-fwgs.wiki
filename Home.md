@@ -15,6 +15,7 @@
 
 ## Documentation useful for rendering development
 * [[Example VSCode configs|Info: Example VSCode configs]]
+* [Render debug maps](https://github.com/w23/xash3d-fwgs/issues/33)
 * [[Lighting|Info: Lighting]]
 * [[Textures|Info: Textures]]
 * [[Sprite transparency mode|Info: Sprite transparency mode]]
