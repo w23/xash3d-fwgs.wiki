@@ -3,6 +3,7 @@
 * [[How to add support for mod in ray tracing|English: How to add support for mod in ray tracing]]
 * [[Format of patches|English: Format of patches]]
 * [[PBR material format|English: PBR material format]]
+* [[List of console commands|English: List of console commands]]
 * Misc
   * [[VK on RPi4|English: VK on RPi4]]
 
@@ -10,8 +11,7 @@
 * [[Как добавить поддержку мода в трассировке лучей|Русский: Как добавить поддержку мода в трассировке лучей]]
 * [[Формат патчей|Русский: Формат патчей]]
 * [[Формат PBR материалов|Русский: Формат PBR материалов]]
-* Другое
-  * [[Список консольных команд|Русский: Список консольных команд]]
+* [[Список консольных команд|Русский: Список консольных команд]]
 
 ## Documentation useful for rendering development
 * [[Example VSCode configs|Info: Example VSCode configs]]
