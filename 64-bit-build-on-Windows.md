@@ -68,15 +68,10 @@ Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `xash3d-fwgs/build/amd64-debug-pre
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
 ```
 cd hlsdk-xash3d
-./waf configure -8 -T release -o build/amd64-release --prefix=build/amd64-release-prefix -P
-./waf build
+./waf configure -8 -T release
+./waf install --destdir=path_to_xash3d
 cd ..
 ```
-Note that there's no `./waf install`. It's broken.
-
-Manually copy resulting files from `hlsdk-xash3d/build/amd64-release/` to `xash3d-fwgs/build/amd64-debug-prefix/valve/`:
-- `cl_dll/client_amd64.dll` to `cl_dlls/client_amd64.dll`
-- `dlls/hl_amd64.dll` to `dlls/hl_amd64.dll`
 
 ## Run
 Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
