@@ -1,5 +1,5 @@
 * General
-  * `vk_rtx_toggle` or  `vk_rtx 0|1` - Switch renderer to normal mode or to rtx mode.
+  * `vk_rtx_toggle` or  `vk_rtx 0|1` - Switch renderer to normal mode or to rtx mode. Assign the toggle to a key like this `bind t vk_rtx_toggle`.
   * `vk_rtx_bounces` - Number of light bounces. 
   * `vk_device_target_id` - Set video cards ID with ray extension support (if you have many video cards).
   * `r_show_devices` - Print all available GPUs in the system.
