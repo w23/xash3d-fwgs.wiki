@@ -52,29 +52,29 @@ git clone https://github.com/FWGS/xash-extras
 export PYTHONIOENCODING=utf-8
 
 cd xash3d-fwgs
-./waf configure -8 -T debug -o build/amd64-debug --prefix=build/amd64-debug-prefix --sdl2=C:\\SDK\\SDL2-2.0.14 -P
-./waf build && ./waf install
+./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
+./waf install --destdir=path_to_xash3d-fwgs
 cd ..
 ```
-Now xash3d engine is installed in `xash3d-fwgs/build/amd64-debug-prefix`.
+Now xash3d engine is installed in `path_to_xash3d-fwgs`.
 
 ### Copy Half-Life data
-Just copy the entire `Half-Life/valve` directory to `xash3d-fwgs/build/amd64-debug-prefix/valve`.
+Just copy the entire `Half-Life/valve` directory to `path_to_xash3d-fwgs/valve`.
 
 ### Copy SDL dll
-Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `xash3d-fwgs/build/amd64-debug-prefix/`
+Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_xash3d-fwgs/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
 ```
 cd hlsdk-xash3d
 ./waf configure -8 -T release
-./waf install --destdir=path_to_xash3d
+./waf install --destdir=path_to_xash3d-fwgs
 cd ..
 ```
 
 ## Run
-Now you can cd to `xash3d-fwgs/build/amd64-debug-prefix` and run `xash3d.exe`
+Now you can cd to `path_to_xash3d-fwgs` and run `xash3d.exe`
 
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
