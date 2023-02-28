@@ -48,9 +48,6 @@ git clone https://github.com/FWGS/xash-extras
 ## Build things
 ### Build Xash3D
 ```
-# Make sure that python can eat whatever non-western locale you might have
-export PYTHONIOENCODING=utf-8
-
 cd xash3d-fwgs
 ./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
 ./waf install --destdir=path_to_xash3d-fwgs
