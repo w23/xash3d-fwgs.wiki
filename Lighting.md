@@ -23,7 +23,7 @@ A value of 100-300 is reasonable for a large, dim surface, like slime, lava, or 
 Surface lighting falls off with the sqare of distance, so if you double the height of a room, you will need to have four times the light intensity on the ceiling to get the floor the same brightness.  The walls would then be much brighter near the top than they were with the smaller room as well.
 (QRAD DOCUMENTATION)
 
-### rad file, see #37 
+### rad file, see [Textures](https://github.com/w23/xash3d-fwgs/wiki/Textures)
 * `TextureName R G B V` 
 * `TextureName R G B` 
 * `TextureName V`
