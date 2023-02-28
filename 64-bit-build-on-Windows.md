@@ -49,8 +49,8 @@ git clone https://github.com/FWGS/xash-extras
 ### Build Xash3D
 ```
 cd xash3d-fwgs
-./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
-./waf install --destdir=path_to_xash3d-fwgs
+./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14 --prefix=path_to_xash3d-fwgs
+./waf install
 cd ..
 ```
 Now xash3d engine is installed in `path_to_xash3d-fwgs`.
