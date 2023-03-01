@@ -10,7 +10,7 @@ launch.json
             "name": "(Windows) Launch",
             "type": "cppvsdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/build/amd64-debug-prefix/xash3d.exe",
+            "program": "path_to_xash3d-fwgs/xash3d.exe",
             "args": [
 				"-ref", "vk",
 				"-vkdebug",
@@ -31,7 +31,7 @@ launch.json
 				//"+load", "save020",
 			],
             "stopAtEntry": false,
-            "cwd": "${workspaceFolder}/build/amd64-debug-prefix/",
+            "cwd": "path_to_xash3d-fwgs/",
             "environment": [],
             "console": "integratedTerminal",
 			"preLaunchTask": "build"
