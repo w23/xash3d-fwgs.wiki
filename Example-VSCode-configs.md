@@ -50,7 +50,7 @@ tasks.json
 		{
 			"label": "waf configure",
 			"type": "shell",
-			"command": "./waf configure -8 -T debug -o build/amd64-debug --prefix=build/amd64-debug-prefix --sdl2=C:\\SDK\\SDL2-2.0.14 --aftermath=C:\\SDK\\NVIDIA_Nsight_Aftermath_SDK_2021.1.0.21090",
+			"command": "./waf configure -8 -T debug --sdl2=C:\\SDK\\SDL2-2.0.14 --aftermath=C:\\SDK\\NVIDIA_Nsight_Aftermath_SDK_2021.1.0.21090" --prefix=path_to_xash3d-fwgs,
 		},
 		{
 			"label": "waf build",
