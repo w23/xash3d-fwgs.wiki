@@ -22,4 +22,4 @@ These APIs are supported in both the software and hardware renderer.
 
 ***
 
-In fact, the api has already been [extended](https://github.com/w23/xash3d-fwgs/blob/d6d9011dcc92ea33eac41dc649de5bd7b7c514d4/engine/ref_api.h#L596-L610)
+In fact, the api has already been [extended](https://github.com/w23/xash3d-fwgs/blob/d6d9011dcc92ea33eac41dc649de5bd7b7c514d4/engine/ref_api.h#L596-L610).
