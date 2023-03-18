@@ -66,4 +66,6 @@ A path starting with `/` leads to the root `/pbr/`.
 A path starting without `/` leads to the subdirectory in which the involved `materials.mat` is located.
 Relative paths are possible (e.g. you can refer to textures in subdirectories).
 
-There is also a key `"force_reload" "1"` which is written in a block of desired texture (immediately the next line after the "for" "texture" otherwise it will not work) for her quick reload via the console command `vk_rtx_reload_materials` (you can key in, for example `bind m vk_rtx_reload_materials`).
+Other keys:
+* `"force_reload" "1"` which is written in a block of desired texture (immediately the next line after the "for" "texture" otherwise it will not work) for her quick reload via the console command `vk_rtx_reload_materials` (you can key in, for example `bind m vk_rtx_reload_materials`).
+* `"new" "texturename"` (repeat name for "for") to create a new texture that is not on the map, to patch one texture to another, declared inside `/maps/mapname.bsp/mapname.bsp.mat` and then in `/luchiki/maps/mapname.bsp.patch` set `_xvk_texture` with this name.
