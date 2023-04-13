@@ -51,11 +51,11 @@ Also available:
 
 `"base_color" "R G B A"` to set the color without texture (useful for debugging/simple metals/correcting an existing texture), where R G B A is red green blue alpha, the data is in floating point format, 0 to 1.
 
-`"metalness" "V"` to specify metal or dielectric surface, where V is a value of 1 (metal) or 0 (dielectric).
+`"metalness" "V"` to specify metal or dielectric surface, where V is a value of 1 (metal) or 0 (dielectric), also for intensity (metal_map * V).
 
-`"roughness" "V"` to specify roughness, where V is a floating point value from 0 (completely smooth) to 1 (completely rough).
+`"roughness" "V"` to specify roughness, where V is a floating point value from 0 (completely smooth) to 1 (completely rough), also for intensity (roughness_map * V).
 
-`"normal_scale" "V"` to specify normal intensity, where V is a floating point value from 0 (no normalmap) to x (normalmap * x).
+`"normal_scale" "V"` to specify normalmap intensity, where V is a floating point value from 0 (no normalmap) to x (normalmap * x).
 
 Only the `"basecolor_map"` is available for sprites, the other textures will be ignored. 
 Map of normals at the moment does not apply to models, this is a known problem.
