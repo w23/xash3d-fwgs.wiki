@@ -55,7 +55,7 @@ Also available:
 
 `"roughness" "V"` to specify roughness, where V is a floating point value from 0 (completely smooth) to 1 (completely rough).
 
-`"normal scale" "V"` to specify normal intensity, where V is a floating point value from 0 (no normalmap) to x (normalmap * x).
+`"normal_scale" "V"` to specify normal intensity, where V is a floating point value from 0 (no normalmap) to x (normalmap * x).
 
 Only the `"basecolor_map"` is available for sprites, the other textures will be ignored. 
 Map of normals at the moment does not apply to models, this is a known problem.
