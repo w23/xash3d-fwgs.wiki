@@ -7,9 +7,7 @@
 * For debugging/development
   * `ui_infotool` - Enable surface information mode.
   * `vk_rtx_reload` - Reload the shaders.
-  * `vk_rtx_reload_material` - Reload materials.
-  * `vk_rtx_reload_rad` - Reload rad files.
-  * `vk_rtx_reload_patches` - Reload patch files (does not update surface deletion).
+  * `vk_rtx_reload_patches` - Reload materials, rad & patch files.
   * `vk_lights_dump` - Output the list of light sources to the console/log (`-dev 2` ?).
   * `vk_rtx_light_begin` - The sequence number from which to start bouncing light sources.
   * `vk_rtx_light_end` - Order number from which to end light source cutoff.
