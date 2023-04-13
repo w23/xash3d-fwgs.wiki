@@ -58,7 +58,6 @@ Also available:
 `"normal_scale" "V"` to specify normalmap intensity, where V is a floating point value from 0 (no normalmap) to x (normalmap * x).
 
 Only the `"basecolor_map"` is available for sprites, the other textures will be ignored. 
-Map of normals at the moment does not apply to models, this is a known problem.
 
 A detailed description of the properties of PBR material maps can be read [here](https://academy-api-adobe.substance3d.com/courses/05171e19aa8dc19421385fd9bb9e016e/attachments/6dfaa037-e8f5-4523-ac88-216693b5cf05).
 
