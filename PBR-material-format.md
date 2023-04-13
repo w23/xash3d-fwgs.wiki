@@ -43,18 +43,19 @@ Next come the maps (textures) themselves to replace the original texture. The te
 
 `"normal_map"` a normal map, which is just describing the light shape of the object, the normal has an opengl format, that is, the light areas on top.
 
-`"metal_map"` a metallic map, black (it's monochrome), describes where the metal (white) or dielectric (black) should be contained.
+`"metal_map"` a metallic map, grayscale, describes where the metal (white) or dielectric (black) should be contained.
 
 `"roughness_map"` roughness map, grayscale, indicates where in which part of the texture there should be reflections, the darker the more glossy the surface will be, the lighter the matte.
 
 Also available:
 
-`"base_color" "R G B"` to set the color without texture (useful for debugging/simple metals/correcting an existing texture), where R G B is red green blue, currently the data is in floating point format, 0 to 1, but this may change to 0-255.
+`"base_color" "R G B A"` to set the color without texture (useful for debugging/simple metals/correcting an existing texture), where R G B A is red green blue alpha, the data is in floating point format, 0 to 1.
 
 `"metalness" "V"` to specify metal or dielectric surface, where V is a value of 1 (metal) or 0 (dielectric).
 
 `"roughness" "V"` to specify roughness, where V is a floating point value from 0 (completely smooth) to 1 (completely rough).
 
+`"normal scale" "V"` to specify normal intensity, where V is a floating point value from 0 (no normalmap) to x (normalmap * x).
 
 Only the `"basecolor_map"` is available for sprites, the other textures will be ignored. 
 Map of normals at the moment does not apply to models, this is a known problem.
