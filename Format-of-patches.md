@@ -18,12 +18,13 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
-##### Remove edge 
+##### Change texture coordinates on an edge (scale, offset)
 ```
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
+"_xvk_tex_offset" "0 0"
+"_xvk_tex_scale" "1 1"
 }
-// Alternatively, you can specify an empty texture via "_xvk_texture" ""
 ```
 
 ##### Add or change the emissive of texture
@@ -34,6 +35,13 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
+##### Remove edge 
+```
+{
+"_xvk_surface_id" "id" // target edge, can be a set of ids with a space
+}
+// Alternatively, you can specify an empty texture via "_xvk_texture" ""
+```
 
 ##### Add entity
 ```
