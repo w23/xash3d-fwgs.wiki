@@ -11,5 +11,5 @@
   * `vk_lights_dump` - Output the list of light sources to the console/log (`-dev 2` ?).
   * `vk_rtx_light_begin` - The sequence number from which to start bouncing light sources.
   * `vk_rtx_light_end` - Order number from which to end light source cutoff.
-  * `vk_rtx_freeze` - Freeze the renderer, while you can move around the map. Obsolete, better to use `playersonly`.
+  * `playersonly` - Freeze the game, while you can move around the map.
   * `r_lightmap` - Enable lighting only mode, almost like in gl, but showing normals and reflections.
