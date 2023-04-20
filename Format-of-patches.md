@@ -60,6 +60,14 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
+##### Move the func-brush entity
+```
+{
+"_xvk_ent_id" "id" // target entity, there can be multiple id's with a space
+"origin" "X Y Z" // change the entity's position
+}
+```
+
 ##### Remove entity
 ```
 {
