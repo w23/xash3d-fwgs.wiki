@@ -10,6 +10,13 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 
 #### Features list
 
+##### Change normal smoothing threshold for the map
+```
+{
+"_xvk_smoothing_threshold" "50" // angle in degrees, default 45
+}
+```
+
 ##### Change texture on the edge
 ```
 {
