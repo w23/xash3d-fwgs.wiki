@@ -17,6 +17,20 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
+##### Change normal smoothing for faces
+```
+{
+"_xvk_smoothing_group" "id id" // target faces, can be a set of ids with a space
+}
+```
+
+##### Remove normal smoothing between faces
+```
+{
+"_xvk_smoothing_excluded_pairs" "id id" // target faces, can be a set of ids with a space
+}
+```
+
 ##### Change texture on the edge
 ```
 {
