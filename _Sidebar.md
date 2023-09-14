@@ -1,5 +1,5 @@
 ## English
-* [[64 bit build on Windows]]
+* [[How to build a 64bit]]
 * [[List of console commands]]
 * [[How to add ray tracing support to mod]]
 * [[Format of patches]]
