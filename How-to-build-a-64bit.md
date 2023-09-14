@@ -4,15 +4,13 @@
 Note that it is a work in progress. It will most certainly look weird, have glitches, not work as expected, or completely refuse to work.
 
 ## Why do you even need 64bit build?
-Ray tracing extensions are only supported for 64bit processes (at least on Nvidia). 32bit process just won't see any ray tracing available even when using the latest drivers and a capable GPU.
+Ray tracing extensions are only supported for 64bit processes. 32bit process just won't see any ray tracing available even when using the latest drivers and a capable GPU.
 Therefore, for RTX we need to build 64bit binaries.
 
 ## What if I'm running Linux?
 It works on Linux too, and in fact it is mostly developed on Linux.
 Instructions are essentially the same, just `s/dll/so/g` and you should be good to go.
-Note that as of writing (Sep 2021) you need amdgpu-pro drivers to get ray tracing extensions on AMD GPUs. Installing just `amdvlk64.so.1.0` with its icd json file should be enough.
-
-UPD: as of early 2023 it is possible to use open source mesa amdgpu drivers. Just set `RADV_PERFTEST=rt` environment variable prior to running it. It is at lest ~30% slower than proprietary amdgpu-pro drivers, but it works, and even runs on Steam Deck!
+Note: As of early 2023 it is possible to use open source mesa amdgpu drivers. Just set `RADV_PERFTEST=rt` environment variable prior to running it. It is at lest ~30% slower than proprietary amdgpu-pro drivers, but it works, and even runs on Steam Deck!
 
 ## Get stuff
 ### Half-Life game data
@@ -49,8 +47,8 @@ git clone https://github.com/FWGS/xash-extras
 ### Build Xash3D
 ```
 cd xash3d-fwgs
-./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14 --prefix=path_to_xash3d-fwgs
-./waf install
+./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
+./waf install --destdir=path_to_xash3d-fwgs
 cd ..
 ```
 Now xash3d engine is installed in `path_to_xash3d-fwgs`.
