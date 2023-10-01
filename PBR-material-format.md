@@ -39,7 +39,7 @@ Then you can specify the textures manually by analogy. The names of the textures
 
 Next come the maps (textures) themselves to replace the original texture. The texture size step is 16 pixels. All textures at this point must be 8bit RGB(A) PNG. 16bits/sample are not suitable yet, nor is grayscale likely. That is, export textures from (for example) Substance B2M will need to be squeezed to 8 bits per channel.
 
-`"for_rendermode"` for which rendering mode to apply the parameters, the default is "kRenderNormal", kRenderTransColor", "kRenderTransTexture", "kRenderGlow", "kRenderTransAlpha", "kRenderTransAdd" are available. Usually translucent objects are "kRenderTransTexture".
+`"for_rendermode"` for which rendering mode to apply the parameters, the default is "kRenderNormal". "kRenderTransColor", "kRenderTransTexture", "kRenderGlow", "kRenderTransAlpha", "kRenderTransAdd" are available. Usually translucent objects are "kRenderTransTexture".
 
 `"basecolor_map"` base color, albedo, similar to a diffuse texture only without extra highlights and shadows (they are done through the normal map), that is, it is devoid of visual volume, as if we have a completely flat surface in front of us.
 
