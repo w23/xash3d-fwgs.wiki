@@ -44,7 +44,7 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 ```
 {
 "_xvk_ent_id" "id"
-"_xvk_map_material" "from_texture to_material"
+"_xvk_map_material" "from_texture to_material" // or "from_texture1 to_material1 from_texture2 to_material2"
 }
 ```
 
