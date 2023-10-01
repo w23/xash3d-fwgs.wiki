@@ -39,6 +39,15 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
+
+##### Change texture of an entity to a material
+```
+{
+"_xvk_ent_id" "id"
+"_xvk_map_material" "from_texture to_material"
+}
+```
+
 ##### Change texture coordinates on an edge (scale, offset)
 ```
 {
