@@ -68,4 +68,4 @@ Relative paths are possible (e.g. you can refer to textures in subdirectories).
 
 Other keys:
 * `"force_reload" "1"` which is written in a block of desired texture (immediately the next line after the "for" "texture" otherwise it will not work) for her quick reload via the console command `vk_rtx_reload_patches` (you can key in, for example `bind g vk_rtx_reload_patches`).
-* `"new" "texturename"` (repeat name for "for") to create a new texture that is not on the map, to patch one texture to another, declared inside `/maps/mapname.bsp/mapname.mat` and then in `/luchiki/maps/mapname.patch` set `_xvk_texture` with this name.
+* `"new" "texturename"` (repeat name for "for") to create a new texture that is not on the map, to patch one texture to another, declared inside `/maps/mapname.bsp/mapname.mat` and then in `/luchiki/maps/mapname.patch` set `_xvk_material` with this name.
