@@ -3,7 +3,7 @@
 * [[List of console commands]]
 * [[How to add ray tracing support to mod]]
 * [[Format of patches]]
-* [[PBR material format]]
+* [[Format of PBR materials]]
 * Misc
   * [[VK on RPi4]]
 
