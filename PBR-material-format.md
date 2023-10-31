@@ -4,11 +4,9 @@ In the directory of the mod (`valve` etc.) put the folder `pbr`, here is its str
 * `/pbr/`
   * `/materials.mat` — global file for base materials.
   * `/wadname.wad/wadname.mat` — materials to replace the textures of a specific wad file (if it is specified in the map).
-  * `/maps/mapname.bsp/mapname.bsp.mat` — materials used only on the specific map.
-  * `/models/materials.mat` — a common material file for all models (contains the includes).
-  * `/models/modelname/modelname.mdl.mat` — file for a specific model (injected through `/models/materials.mat`).
-  * `/sprites/sprites.mat` — a common material file for all sprites (contains the includes).
-  * `/sprites/spritename.spr/spritename.spr.mat` — file for a particular sprite (injected through `/sprites/sprites.mat`).
+  * `/maps/mapname.bsp/mapname.mat` — materials used only on the specific map.
+  * `/models/modelname.mdl/modelname.mat` — file for a specific model.
+  * `/sprites/spritename.spr/spritename.mat` — file for a particular sprite.
 
 
 As already understood, each .mat file can include other material files through a directive:
@@ -70,4 +68,4 @@ Relative paths are possible (e.g. you can refer to textures in subdirectories).
 
 Other keys:
 * `"force_reload" "1"` which is written in a block of desired texture (immediately the next line after the "for" "texture" otherwise it will not work) for her quick reload via the console command `vk_rtx_reload_patches` (you can key in, for example `bind g vk_rtx_reload_patches`).
-* `"new" "texturename"` (repeat name for "for") to create a new texture that is not on the map, to patch one texture to another, declared inside `/maps/mapname.bsp/mapname.bsp.mat` and then in `/luchiki/maps/mapname.bsp.patch` set `_xvk_texture` with this name.
+* `"new" "texturename"` (repeat name for "for") to create a new texture that is not on the map, to patch one texture to another, declared inside `/maps/mapname.bsp/mapname.mat` and then in `/luchiki/maps/mapname.patch` set `_xvk_texture` with this name.
