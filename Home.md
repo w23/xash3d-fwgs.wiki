@@ -15,7 +15,7 @@
 
 ## Documentation useful for rendering development
 * [[Example VSCode configs]]
-* [Render debug maps](https://github.com/w23/xash3d-fwgs/issues/33)
+* [Render debug maps](https://github.com/0x4E69676874466F78/test_maps_for_hlrtx_project) ([old topic](https://github.com/w23/xash3d-fwgs/issues/33))
 * [[Lighting]]
 * [[Textures]]
 * [[Sprite transparency mode]]
