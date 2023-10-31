@@ -24,6 +24,13 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
+##### Remove normal smoothing completely for a face near its neighbors
+```
+{
+"_xvk_smoothing_excluded "id" // target faces, can be a set of ids with a space
+}
+```
+
 ##### Remove normal smoothing between faces
 ```
 {
@@ -38,7 +45,6 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 "_xvk_texture" "texturename"
 }
 ```
-
 
 ##### Change texture of an entity to a material
 ```
