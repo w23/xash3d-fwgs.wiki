@@ -10,7 +10,7 @@
   * `rt_debug_reload_patches` - Reload materials, rad & patch files.
   * `rt_debug_lights_dump` - Output the list of light sources to the console/log (`-dev 2` ?).
   * `playersonly` - Freeze the game, while you can move around the map.
-  * `rt_debug_display_only` - Display only the specified channel (nshade, ngeom, basecolor, basealpha, ...).
+  * `rt_debug_display_only` - Display only the specified channel (nshade, ngeom, basecolor, basealpha, surfhash, ...).
   * `r_lightmap` - Enable lighting only mode, almost like in gl, but showing normals, reflections, emissive textures.
   * `rt_force_disable` - Force ray expansions off (starts rendering exclusively in rasterization).
   * `rt_capable` - Indicates whether ray tracing extensions are available.
