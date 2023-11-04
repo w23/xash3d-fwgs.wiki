@@ -42,7 +42,7 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 ```
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
-"_xvk_texture" "texturename"
+"_xvk_material" "materialname" // or existing map texture name
 }
 ```
 
