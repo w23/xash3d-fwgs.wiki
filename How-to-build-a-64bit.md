@@ -14,7 +14,7 @@ Note: As of early 2023 it is possible to use open source mesa amdgpu drivers. Ju
 
 ## Get stuff
 ### Half-Life game data
-You need to e.g. install Steam WON version or something. Older/original GoldSrc one, not newer Source one.
+You need to e.g. install Steam version or something. Older/original (WON) GoldSrc one, not newer Source one.
 
 ### Vulkan SDK
 Download one from https://vulkan.lunarg.com/ and install it.
