@@ -31,7 +31,7 @@ git clone --recursive https://github.com/w23/xash3d-fwgs
 
 ### HLSDK-Xash3D
 ```sh
-git clone https://github.com/FWGS/hlsdk-xash3d
+git clone https://github.com/FWGS/hlsdk-portable
 ```
 
 ## Build things
@@ -45,7 +45,7 @@ cd ..
 Now xash3d engine is installed in `path_to_gamedir`.
 
 ### Copy Half-Life data
-Just copy the entire `Half-Life/valve` directory to `path_to_gamedir/valve`
+Just copy the entire `Half-Life/valve` directory to `path_to_gamedir/` (not its contents, but the valve directory itself)
 
 ### Copy SDL dll
 Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_gamedir/`
