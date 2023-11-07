@@ -27,10 +27,7 @@ If you're on Linux there's a high chance that you can just use your package mana
 ### Xash3D-FWGS engine
 (assumes that you're in Git Bash shell)
 ```
-git clone https://github.com/w23/xash3d-fwgs
-cd xash3d-fwgs
-git submodule update --init --recursive
-cd ..
+git clone --recursive https://github.com/w23/xash3d-fwgs
 ```
 
 ### HLSDK-Xash3D
