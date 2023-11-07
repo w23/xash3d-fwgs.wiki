@@ -25,7 +25,6 @@ If you're on Linux there's a high chance that you can just use your package mana
 2. Unpack it somewhere. Example: `C:\SDK\SDL2-2.0.14`
 
 ### Xash3D-FWGS engine
-(assumes that you're in Git Bash shell)
 ```
 git clone --recursive https://github.com/w23/xash3d-fwgs
 ```
