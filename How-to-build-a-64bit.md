@@ -38,11 +38,6 @@ cd ..
 git clone https://github.com/FWGS/hlsdk-xash3d
 ```
 
-### Xash-extras (optional)
-```
-git clone https://github.com/FWGS/xash-extras
-```
-
 ## Build things
 ### Build Xash3D
 ```
