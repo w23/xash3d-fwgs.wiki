@@ -25,18 +25,18 @@ If you're on Linux there's a high chance that you can just use your package mana
 2. Unpack it somewhere. Example: `C:\SDK\SDL2-2.0.14`
 
 ### Xash3D-FWGS engine
-```
+```sh
 git clone --recursive https://github.com/w23/xash3d-fwgs
 ```
 
 ### HLSDK-Xash3D
-```
+```sh
 git clone https://github.com/FWGS/hlsdk-xash3d
 ```
 
 ## Build things
 ### Build Xash3D
-```
+```sh
 cd xash3d-fwgs
 ./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
 ./waf install --destdir=path_to_gamedir
@@ -52,7 +52,7 @@ Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_gamedir/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
-```
+```sh
 cd hlsdk-xash3d
 ./waf configure -8 -T release
 ./waf install --destdir=path_to_gamedir
