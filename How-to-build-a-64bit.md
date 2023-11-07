@@ -54,22 +54,22 @@ cd ..
 Now xash3d engine is installed in `path_to_gamedir`.
 
 ### Copy Half-Life data
-Just copy the entire `Half-Life/valve` directory to `gamedir/valve`.
+Just copy the entire `Half-Life/valve` directory to `path_to_gamedir/valve`.
 
 ### Copy SDL dll
-Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `gamedir/`
+Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_gamedir/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
 ```
 cd hlsdk-xash3d
 ./waf configure -8 -T release
-./waf install --destdir=gamedir
+./waf install --destdir=path_to_gamedir
 cd ..
 ```
 
 ## Run
-Now you can cd to `gamedir` and run `xash3d.exe`
+Now you can cd to `path_to_gamedir` and run `xash3d.exe`
 
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
