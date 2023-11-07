@@ -48,28 +48,28 @@ git clone https://github.com/FWGS/xash-extras
 ```
 cd xash3d-fwgs
 ./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
-./waf install --destdir=path_to_xash3d-fwgs
+./waf install --destdir=path_to_gamedir
 cd ..
 ```
-Now xash3d engine is installed in `path_to_xash3d-fwgs`.
+Now xash3d engine is installed in `path_to_gamedir`.
 
 ### Copy Half-Life data
-Just copy the entire `Half-Life/valve` directory to `path_to_xash3d-fwgs/valve`.
+Just copy the entire `Half-Life/valve` directory to `gamedir/valve`.
 
 ### Copy SDL dll
-Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_xash3d-fwgs/`
+Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `gamedir/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
 ```
 cd hlsdk-xash3d
 ./waf configure -8 -T release
-./waf install --destdir=path_to_xash3d-fwgs
+./waf install --destdir=gamedir
 cd ..
 ```
 
 ## Run
-Now you can cd to `path_to_xash3d-fwgs` and run `xash3d.exe`
+Now you can cd to `gamedir` and run `xash3d.exe`
 
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
@@ -77,5 +77,3 @@ Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-dev 2` enables verbose logging and console access
 - `-log` makes all console log messages written into `engine.log` file, useful for debugging too
 - `+map c1a0d` makes you load a semi-useful map immediately, spares you from navigating menus, etc.
-
-You can also pass `-rtx` argument which will try to force-enable RTX extensions. As of 2021-02-22 it doesn't do anything else yet.
