@@ -53,7 +53,7 @@ Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_gamedir/`
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
 ```sh
-cd hlsdk-xash3d
+cd hlsdk-portable
 ./waf configure -8 -T release
 ./waf install --destdir=path_to_gamedir
 cd ..
