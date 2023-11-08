@@ -54,11 +54,12 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
-##### Change texture coordinates on an edge (scale, offset)
+##### Change texture coordinates on an edge (scale, offset, rotation)
 ```
 {
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
-"_xvk_tex_offset" "0 0"
+"_xvk_tex_rotate" "90" // keep in mind that rotation is not centered and we need to correct the offset after it.
+"_xvk_tex_offset" "100 100"
 "_xvk_tex_scale" "1 1"
 }
 ```
