@@ -48,7 +48,7 @@ Now xash3d engine is installed in `path_to_gamedir`.
 Just copy the entire `Half-Life/valve` directory to `path_to_gamedir/` (not its contents, but the valve directory itself)
 
 ### Copy SDL dll
-Copy `C:\SDK\SDL2-2.0.14\lib\x64\SDL2.dll` to `path_to_gamedir/`
+Copy `C:\SDL2-devel-2.28.5-VC\lib\x64\SDL2.dll` to `path_to_gamedir/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
