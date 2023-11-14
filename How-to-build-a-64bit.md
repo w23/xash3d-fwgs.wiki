@@ -21,8 +21,8 @@ Download one from https://vulkan.lunarg.com/ and install it.
 If you're on Linux there's a high chance that you can just use your package manager to install it.
 
 ### SDL2
-1. Get `(Visual C++ 32/64-bit)` SDL2 from https://www.libsdl.org/download-2.0.php. Example: `SDL2-devel-2.0.14-VC.zip`
-2. Unpack it somewhere. Example: `C:\SDK\SDL2-2.0.14`
+1. Get `(Visual C++ 32/64-bit)` SDL2 from https://www.libsdl.org/download-2.0.php. Example: `SDL2-devel-2.28.5-VC.zip`
+2. Unpack it somewhere. Example: `C:\SDL2-devel-2.28.5-VC`
 
 ### Xash3D-FWGS engine
 ```sh
@@ -38,7 +38,7 @@ git clone https://github.com/FWGS/hlsdk-portable
 ### Build Xash3D
 ```sh
 cd xash3d-fwgs
-./waf configure -8 -T debug --sdl2=C:\SDK\SDL2-2.0.14
+./waf configure -8 -T debug --sdl2=C:\SDL2-devel-2.28.5-VC
 ./waf install --destdir=path_to_gamedir
 cd ..
 ```
