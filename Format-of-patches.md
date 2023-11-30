@@ -120,4 +120,12 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
+##### Change rendermode
+```
+{
+"_xvk_ent_id" "id" // the target entity, there can be multiple id's with a space
+"rendermode" "0" // number of rendermode (0: "Normal", 1: "Color", 2: "Texture", 3: "Glow", 4: "Solid", 5: "Additive")
+}
+```
+
 
