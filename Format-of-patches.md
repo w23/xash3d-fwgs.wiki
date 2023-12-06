@@ -1,12 +1,12 @@
 #### Where to get the information from
-* Get surface id via `ui_infotool 1`, or via [bspguy](https://github.com/wootguy/bspguy) (debug info panel face id item).
-* You can get entity id through ~~`ui_infotool 1`~~ `engine.log` (`-dev 2 -log`), or through [bspguy](https://github.com/wootguy/bspguy) (debug info panel entity id item).
+* Get surface id via `r_infotool 1`, or via [bspguy](https://github.com/wootguy/bspguy) (debug info panel face id item).
+* You can get entity id through ~~`r_infotool 1`~~ `engine.log` (`-dev 2 -log`), or through [bspguy](https://github.com/wootguy/bspguy) (debug info panel entity id item).
 
-Patches are located in `modname/luchiki/maps/mapname.bsp.patch` where modname is the name of the mod (valve for hl), mapname is the name of the target map. Examples are in `ref/vk/data/valve/luchiki`.
+Patches are located in `modname/luchiki/maps/mapname.patch` where modname is the name of the mod (valve for HL), mapname is the name of the target map. Examples are in `ref/vk/data/valve/luchiki`.
 
 The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
 
-You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You can key in, for example `bind g vk_rtx_reload_patches`.
+You can reload on-the-fly patches via the `rt_debug_reload_patches` command. You can key in, for example `bind g rt_debug_reload_patches`.
 
 #### Features list
 
@@ -17,7 +17,15 @@ You can reload on-the-fly patches via the `vk_rtx_reload_patches` command. You c
 }
 ```
 
-##### Change normal smoothing for faces
+##### Add normal smoothing for all entity faces
+```
+{
+"_xvk_ent_id" "id" // target entity, there can be multiple id's with a space
+"_xvk_smooth_entire_model" "1" // smooth all faces of the entity
+}
+```
+
+##### Add normal smoothing for faces
 ```
 {
 "_xvk_smoothing_group" "id id" // target faces, can be a set of ids with a space
