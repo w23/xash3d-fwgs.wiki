@@ -1,10 +1,10 @@
 #### Where to get the information from
-* Get surface id via `r_infotool 1`, or via [bspguy](https://github.com/wootguy/bspguy) (debug info panel face id item).
-* You can get entity id through ~~`r_infotool 1`~~ `engine.log` (`-dev 2 -log`), or through [bspguy](https://github.com/wootguy/bspguy) (debug info panel entity id item).
+* Get surface id via `r_infotool 1`, or via [newbspguy](https://github.com/UnrealKaraulov/newbspguy/releases) (debug info panel face id item).
+* You can get entity id through through [newbspguy](https://github.com/UnrealKaraulov/newbspguy/releases) (debug info panel entity id item).
 
 Patches are located in `modname/luchiki/maps/mapname.patch` where modname is the name of the mod (valve for HL), mapname is the name of the target map. Examples are in `ref/vk/data/valve/luchiki`.
 
-The format is similar to [PBR-material-format](https://github.com/w23/xash3d-fwgs/wiki/English:-PBR-material-format), only the keys are different.
+The format is similar to [[Format of PBR materials]], only the keys are different.
 
 You can reload on-the-fly patches via the `rt_debug_reload_patches` command. You can key in, for example `bind g rt_debug_reload_patches`.
 
@@ -86,6 +86,13 @@ You can reload on-the-fly patches via the `rt_debug_reload_patches` command. You
 "_xvk_surface_id" "id" // target edge, can be a set of ids with a space
 }
 // Alternatively, you can specify an empty texture via "_xvk_texture" ""
+```
+
+##### Remove all sky surfaces
+```
+{
+"_xvk_remove_all_sky_surfaces" "1"
+}
 ```
 
 ##### Add entity
