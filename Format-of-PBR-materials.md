@@ -76,3 +76,23 @@ Other keys:
 #### Skyboxes
 For HDR skyboxes there is a mat file of the same skyname with a single exposure parameter
 * `"exposure" "V"`
+
+## Testing without ray tracing support
+Testing PBR materials without rays is possible via the `vk_use_material_textures 0|1` command, but needs a gamma patch:
+```diff
+diff --git a/ref/vk/vk_materials.c b/ref/vk/vk_materials.c
+index 2f68e0f8..08ea71ed 100644
+--- a/ref/vk/vk_materials.c
++++ b/ref/vk/vk_materials.c
+@@ -277,7 +277,8 @@ static void loadMaterialsFromFile( const char *filename, int depth ) {
+                                } \
+                        } while(0)
+
+-                       LOAD_TEXTURE_FOR(basecolor_map, tex_base_color, kColorspaceNative);
++                       //LOAD_TEXTURE_FOR(basecolor_map, tex_base_color, kColorspaceNative);
++                       LOAD_TEXTURE_FOR(basecolor_map, tex_base_color, kColorspaceGamma);
+                        LOAD_TEXTURE_FOR(normal_map, tex_normalmap, kColorspaceLinear);
+                        LOAD_TEXTURE_FOR(metal_map, tex_metalness, kColorspaceLinear);
+                        LOAD_TEXTURE_FOR(roughness_map, tex_roughness, kColorspaceLinear);
+```
+This only shows the base textures, no normal maps or anything else.
