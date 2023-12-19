@@ -97,3 +97,4 @@ index 2f68e0f8..08ea71ed 100644
                         LOAD_TEXTURE_FOR(metal_map, tex_metalness, kColorspaceLinear);
                         LOAD_TEXTURE_FOR(roughness_map, tex_roughness, kColorspaceLinear);
 ```
+При этом показываются только базовые текстуры, без карт нормалей и прочего.
