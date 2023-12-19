@@ -79,7 +79,7 @@
 * `"exposure" "V"`
 
 
-## Тестирование без лучей
+## Тестирование без поддержки лучей
 Тестирование PBR-материалов без лучей возможно через команду `vk_use_material_textures 0|1`, но нужен патч на гамму:
 ```diff
 diff --git a/ref/vk/vk_materials.c b/ref/vk/vk_materials.c
