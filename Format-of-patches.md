@@ -1,5 +1,5 @@
 #### Where to get the information from
-* Get surface id via `r_infotool 1`, or via [newbspguy](https://github.com/UnrealKaraulov/newbspguy/releases) (debug info panel face id item).
+* Get surface id via `r_infotool 1`, or via [newbspguy](https://github.com/UnrealKaraulov/newbspguy/releases) (debug info panel face id item or CTRL+C for selected faces).
 * You can get entity id through through [newbspguy](https://github.com/UnrealKaraulov/newbspguy/releases) (debug info panel entity id item).
 
 Patches are located in `modname/luchiki/maps/mapname.patch` where modname is the name of the mod (valve for HL), mapname is the name of the target map. Examples are in `ref/vk/data/valve/luchiki`.
