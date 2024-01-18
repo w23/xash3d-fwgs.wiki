@@ -112,6 +112,14 @@ You can reload on-the-fly patches via the `rt_debug_reload_patches` command. You
 }
 ```
 
+##### Change sun solid angle
+```
+{
+"_xvk_ent_id" "id" // target light_environment entity, could be multiple ids with a space
+"_xvk_solid_angle" "V" // angle in steradians (adjusts the blurring of shadows from light_environment)
+}
+```
+
 ##### Move the func-brush entity
 ```
 {
