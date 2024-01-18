@@ -74,8 +74,9 @@ Other keys:
 * `"inherit" "materialname"` using material parameters for some texture.
 
 #### Skyboxes
-For HDR skyboxes there is a mat file of the same skyname with a single exposure parameter
-* `"exposure" "V"`
+For HDR skyboxes there is a mat file of the same skyname
+* `"exposure" "V"` // exposure 
+* `"sun_solid_angle" "V"` angle in steradians (adjusts the blurring of shadows from `light_environment`)
 
 ## Testing without ray tracing support
 Testing PBR materials without rays is possible via the `vk_use_material_textures 0|1` command, but needs a gamma patch:
