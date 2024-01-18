@@ -75,7 +75,7 @@ Other keys:
 
 #### Skyboxes
 For HDR skyboxes there is a mat file of the same skyname
-* `"exposure" "V"` // exposure 
+* `"exposure" "V"` exposure 
 * `"sun_solid_angle" "V"` angle in steradians (adjusts the blurring of shadows from `light_environment`)
 
 ## Testing without ray tracing support
