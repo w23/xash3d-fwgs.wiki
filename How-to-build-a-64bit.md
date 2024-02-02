@@ -39,28 +39,28 @@ git clone https://github.com/FWGS/hlsdk-portable
 ```sh
 cd xash3d-fwgs
 ./waf configure -8 -T debug --sdl2=C:\SDL2-devel-2.28.5-VC
-./waf install --destdir=path_to_gamedir
+./waf install --destdir=path_to_maindir
 cd ..
 ```
-Now xash3d engine is installed in `path_to_gamedir`.
+Now xash3d engine is installed in `path_to_maindir`.
 
 ### Copy Half-Life data
-Just copy the entire `Half-Life/valve` directory to `path_to_gamedir/` (not its contents, but the valve directory itself)
+Just copy the entire `Half-Life/valve` directory to `path_to_maindir/` (not its contents, but the valve directory itself)
 
 ### Copy SDL dll
-Copy `C:\SDL2-devel-2.28.5-VC\lib\x64\SDL2.dll` to `path_to_gamedir/`
+Copy `C:\SDL2-devel-2.28.5-VC\lib\x64\SDL2.dll` to `path_to_maindir/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
 ```sh
 cd hlsdk-portable
 ./waf configure -8 -T release
-./waf install --destdir=path_to_gamedir
+./waf install --destdir=path_to_maindir
 cd ..
 ```
 
 ## Run
-Now you can cd to `path_to_gamedir` and run `xash3d.exe`
+Now you can cd to `path_to_maindir` and run `xash3d.exe`
 
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
