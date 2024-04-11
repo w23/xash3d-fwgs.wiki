@@ -61,7 +61,7 @@
 
 Для спрайтов доступна только `"basecolor_map"`, остальные текстуры будут проигнорированы. 
 
-Подробное описание свойств карт PBR материалов можно прочитать [тут](https://academy-api-adobe.substance3d.com/courses/05171e19aa8dc19421385fd9bb9e016e/attachments/6dfaa037-e8f5-4523-ac88-216693b5cf05).
+Подробное описание свойств карт PBR материалов можно прочитать [тут](https://web.archive.org/web/20211224003812/https://academy-api-adobe.substance3d.com/courses/05171e19aa8dc19421385fd9bb9e016e/attachments/6dfaa037-e8f5-4523-ac88-216693b5cf05).
 
 После ключа той или иной карты указывается в значении путь к ней. 
 Путь начинающийся с `/` ведёт на корень `/pbr/`. 
