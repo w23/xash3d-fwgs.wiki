@@ -61,7 +61,7 @@ Also available:
 
 Only the `"basecolor_map"` is available for sprites, the other textures will be ignored. 
 
-A detailed description of the properties of PBR material maps can be read [here](https://academy-api-adobe.substance3d.com/courses/05171e19aa8dc19421385fd9bb9e016e/attachments/6dfaa037-e8f5-4523-ac88-216693b5cf05).
+A detailed description of the properties of PBR material maps can be read [here](https://web.archive.org/web/20211224003812/https://academy-api-adobe.substance3d.com/courses/05171e19aa8dc19421385fd9bb9e016e/attachments/6dfaa037-e8f5-4523-ac88-216693b5cf05).
 
 After the key any map the path to it is specified in the value. 
 A path starting with `/` leads to the root `/pbr/`. 
