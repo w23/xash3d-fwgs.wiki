@@ -21,8 +21,8 @@ Download one from https://vulkan.lunarg.com/ and install it.
 If you're on Linux there's a high chance that you can just use your package manager to install it.
 
 ### SDL2
-1. Get `(Visual C++ 32/64-bit)` SDL2 from https://www.libsdl.org/download-2.0.php. Example: `SDL2-devel-2.28.5-VC.zip`
-2. Unpack it somewhere. Example: `C:\SDL2-devel-2.28.5-VC`
+1. Get `(Visual C++ 32/64-bit)` SDL2 from https://github.com/libsdl-org/SDL/releases/tag/release-2.30.11 Example: `SDL2-devel-2.30.11-VC.zip`
+2. Unpack it somewhere. Example: `C:\SDL2-2.30.11`
 
 ### Xash3D-FWGS engine
 ```sh
@@ -38,7 +38,7 @@ git clone https://github.com/FWGS/hlsdk-portable
 ### Build Xash3D
 ```sh
 cd xash3d-fwgs
-./waf configure -8 -T debug --sdl2=C:\SDL2-devel-2.28.5-VC
+./waf configure -8 -T debug --sdl2=C:\SDL2-2.30.11
 ./waf install --destdir=path_to_maindir
 cd ..
 ```
@@ -48,7 +48,7 @@ Now xash3d engine is installed in `path_to_maindir`.
 Just copy the entire `Half-Life/valve` directory to `path_to_maindir/` (not its contents, but the valve directory itself)
 
 ### Copy SDL dll
-Copy `C:\SDL2-devel-2.28.5-VC\lib\x64\SDL2.dll` to `path_to_maindir/`
+Copy `C:\SDL2-2.30.11\lib\x64\SDL2.dll` to `path_to_maindir/`
 
 ### Build HLSDK-Xash3d
 This is required because native/original Half-Life client.dll is 32-bit, and we're not.
