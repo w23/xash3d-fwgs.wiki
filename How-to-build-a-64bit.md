@@ -17,6 +17,7 @@ You need to e.g. install Steam version or something. Older/original (WON) GoldSr
 
 ### Vulkan SDK
 Windows: Download one from https://vulkan.lunarg.com/ and install it.
+
 GNU/Linux: or install from the package manager or https://vulkan.lunarg.com/sdk/home#linux
 
 ### SDL2
