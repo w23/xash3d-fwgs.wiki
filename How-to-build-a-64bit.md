@@ -7,22 +7,24 @@ Note that it is a work in progress. It will most certainly look weird, have glit
 Ray tracing extensions are only supported for 64bit processes. 32bit process just won't see any ray tracing available even when using the latest drivers and a capable GPU.
 Therefore, for RTX we need to build 64bit binaries.
 
-## What if I'm running Linux?
+## What if I'm running GNU/Linux?
 It works on Linux too, and in fact it is mostly developed on Linux.
-Instructions are essentially the same, just `s/dll/so/g` and you should be good to go.
-Note: As of early 2023 it is possible to use open source mesa amdgpu drivers. Just set `RADV_PERFTEST=rt` environment variable prior to running it. It is at lest ~30% slower than proprietary amdgpu-pro drivers, but it works, and even runs on Steam Deck!
+Note: As of early 2023 it is possible to use open source mesa amdgpu drivers. Just set `RADV_PERFTEST=rt` environment variable prior to running it. It can be ~30% slower than proprietary amdgpu-pro drivers, but it works, and even runs on Steam Deck!
 
 ## Get stuff
 ### Half-Life game data
 You need to e.g. install Steam version or something. Older/original (WON) GoldSrc one, not newer Source one.
 
 ### Vulkan SDK
-Download one from https://vulkan.lunarg.com/ and install it.
-If you're on Linux there's a high chance that you can just use your package manager to install it.
+Windows: Download one from https://vulkan.lunarg.com/ and install it.
+GNU/Linux: or install from the package manager or https://vulkan.lunarg.com/sdk/home#linux
 
 ### SDL2
+Windows:
 1. Get `(Visual C++ 32/64-bit)` SDL2 from https://github.com/libsdl-org/SDL/releases/tag/release-2.30.11 Example: `SDL2-devel-2.30.11-VC.zip`
 2. Unpack it somewhere. Example: `C:\SDL2-2.30.11`
+
+GNU/Linux: just install SDL if you haven't already
 
 ### Xash3D-FWGS engine
 ```sh
@@ -36,22 +38,31 @@ git clone https://github.com/FWGS/hlsdk-portable
 
 ## Build things
 ### Build Xash3D
+Windows:
 ```sh
 cd xash3d-fwgs
 ./waf configure -8 -T debug --sdl2=C:\SDL2-2.30.11
 ./waf install --destdir=path_to_maindir
 cd ..
 ```
+GNU/Linux:
+```sh
+cd xash3d-fwgs
+./waf configure -8 -T debug
+./waf install --destdir=path_to_maindir
+cd ..
+```
+
 Now xash3d engine is installed in `path_to_maindir`.
 
 ### Copy Half-Life data
 Just copy the entire `Half-Life/valve` directory to `path_to_maindir/` (not its contents, but the valve directory itself)
 
-### Copy SDL dll
+### Copy SDL dll (only for Windows)
 Copy `C:\SDL2-2.30.11\lib\x64\SDL2.dll` to `path_to_maindir/`
 
 ### Build HLSDK-Xash3d
-This is required because native/original Half-Life client.dll is 32-bit, and we're not.
+This is required because native/original Half-Life client.dll/so is 32-bit, and we're not.
 ```sh
 cd hlsdk-portable
 ./waf configure -8 -T release
@@ -60,7 +71,7 @@ cd ..
 ```
 
 ## Run
-Now you can cd to `path_to_maindir` and run `xash3d.exe`
+Now you can cd to `path_to_maindir` and run `xash3d.exe` or `xash3d`
 
 Example command line: `xash3d -ref vk -vkdebug -dev 2 -log +map c1a0d` where:
 - `-ref vk` engages Vulkan renderer
