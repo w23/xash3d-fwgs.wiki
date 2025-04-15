@@ -5,7 +5,7 @@ Note that it is a work in progress. It will most certainly look weird, have glit
 
 ## Why do you even need 64bit build?
 Ray tracing extensions are only supported for 64bit processes. 32bit process just won't see any ray tracing available even when using the latest drivers and a capable GPU.
-Therefore, for RTX we need to build 64bit binaries.
+Therefore, for RTX_ON we need to build 64bit binaries.
 
 ## What if I'm running GNU/Linux?
 It works on Linux too, and in fact it is mostly developed on Linux.
